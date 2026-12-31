@@ -52,6 +52,15 @@ jobs:
         run: npm run build
         working-directory: AZ-400/web
 
+      - name: Build isolated Azure OIDC course
+        run: |
+          npm install --no-audit --no-fund --prefix courses/azure-oidc
+          npm run build --prefix courses/azure-oidc
+          mkdir -p AZ-400/web/out/courses/azure-oidc
+          cp -a courses/azure-oidc/build/. AZ-400/web/out/courses/azure-oidc/
+          test -s AZ-400/web/out/courses/azure-oidc/index.html
+          test -s AZ-400/web/out/courses/azure-oidc/overview/index.html
+
       - name: Validate MB-800 preparation and practice engine
         run: |
           node scripts/validate-mb800-prep.mjs
