@@ -20,7 +20,7 @@ Guided lab: configure an Entra workload identity, assign scoped Reader access, c
 
 ## Assessment plan
 
-Diagnostic pre-assessment and formative checks after each module. Proposed summative assessment: trust design (25%), federation configuration (25%), least-privilege controls (25%), validation and evidence (25%). Proposed pass threshold: 80%, with all critical security controls satisfied. Post-assessment measures knowledge gain; follow-up evaluates transfer to workplace practice. Assessment instruments and lab environments are not yet released.
+Diagnostic pre-assessment and formative checks after each module. Proposed summative assessment: trust design (25%), federation configuration (25%), least-privilege controls (25%), validation and evidence (25%). Proposed pass threshold: 80%, with all critical security controls satisfied. Post-assessment measures knowledge gain; follow-up evaluates transfer to workplace practice. Assessment instruments are linked below; provisioned lab environments are not yet released.
 
 ## References
 
@@ -29,3 +29,14 @@ Diagnostic pre-assessment and formative checks after each module. Proposed summa
 - [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview)
 
 Design targets: ADDIE, revised Bloom taxonomy, Kirkpatrick evaluation, WCAG 2.2 AA and relevant ISO 21001, ISO 29993 and ISO/IEC 27001 principles. Formal conformance has not been assessed.
+
+## Start learning
+
+- [Module 1 — Identity foundations](../module-1/)
+- [Module 2 — Microsoft Entra federation](../module-2/)
+- [Module 3 — GitHub Actions security](../module-3/)
+- [Module 4 — Azure RBAC and least privilege](../module-4/)
+- [Module 5 — Troubleshooting and evidence](../module-5/)
+- [Module 6 — Governance and lifecycle](../module-6/)
+- [Guided and independent practical labs](../labs/)
+- [Assessment, rubric and impact evaluation](../assessment/)

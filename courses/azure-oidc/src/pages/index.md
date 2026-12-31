@@ -20,4 +20,4 @@ Replace long-lived cloud credentials with short-lived federated identity. Design
 
 Git, GitHub Actions, Azure CLI and introductory Microsoft Entra ID knowledge. Practical work requires an authorised sandbox subscription and repository. Never use production credentials or resources without authorisation.
 
-**Release status:** curriculum preview; learner enrolment, lab provisioning and certification are not yet available.
+**Release status:** instructional content release candidate; learner enrolment, automated grading, lab provisioning and certification are not yet available.
